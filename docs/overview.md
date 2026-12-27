@@ -12,9 +12,9 @@ Not yet tracked in this repo iteration:
 
 ## Source systems
 
-- CAD source of truth: Onshape document (`fb645318a27646d1d8840be6`)
+- CAD source of truth: Onshape document (`c50ca6451b249995da2748a6`)
 - Build source of truth: this repository
-- Runtime control/model source: https://github.com/Virgileboat/lerobot-humanoid-runtime
+- Runtime control/model source: https://github.com/huggingface/lerobot-humanoid-runtime
 
 ## CAD split
 
@@ -29,5 +29,5 @@ This repository stores STL exports under:
 For every hardware change:
 1. Link it to a CAD revision/context in commit message or PR notes.
 2. Update BOM (`hardware/bom/bom.csv`) if parts change.
-3. If geometry/kinematics change, update runtime model/control artifacts in https://github.com/Virgileboat/lerobot-humanoid-runtime.
+3. If geometry/kinematics change, update runtime model/control artifacts in https://github.com/huggingface/lerobot-humanoid-runtime.
 4. Update assembly/manufacturing docs if process changes.

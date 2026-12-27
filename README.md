@@ -14,17 +14,17 @@ This repo stores the practical build assets needed to reproduce the robot hardwa
 - `IN`: biped platform hardware
 - `OUT` (for now): upper-body hardware
 
-The Onshape document currently contains an upper-body model as well, but this repository iteration tracks only the biped platform assets.
+The Onshape document tracks the biped platform assembly (`bipedal_platform_no_arm`).
 
 ## CAD source of truth
 
 Primary CAD source (Onshape):
-- **Public Onshape CAD (open this first):** https://cad.onshape.com/documents/fb645318a27646d1d8840be6/w/d1cae8805fb652b4d1614997/e/804a1da43f242001a05129b4
+- **Public Onshape CAD (open this first):** https://cad.onshape.com/documents/c50ca6451b249995da2748a6/w/1c8d85dce02ac2f25df553af/e/6705fa9af859d8c94f1592fd
 
 Referenced IDs:
-- Document ID: `fb645318a27646d1d8840be6`
-- Workspace ID: `d1cae8805fb652b4d1614997`
-- Element ID: `804a1da43f242001a05129b4`
+- Document ID: `c50ca6451b249995da2748a6`
+- Workspace ID: `1c8d85dce02ac2f25df553af`
+- Element ID: `6705fa9af859d8c94f1592fd`
 
 ## Repository layout
 
@@ -46,7 +46,7 @@ This mirrors the assembly view and makes part export placement explicit.
 ## Runtime integration
 
 Runtime repository (robot model and control runtime) lives in:
-- https://github.com/Virgileboat/lerobot-humanoid-runtime
+- https://github.com/huggingface/lerobot-humanoid-runtime
 
 Motor commissioning script in this repo is self-contained and does **not** depend on `robstride_toolkit`.
 
