@@ -1,12 +1,12 @@
 # CAD Source
 
 Canonical CAD is maintained in Onshape:
-- https://cad.onshape.com/documents/fb645318a27646d1d8840be6/w/d1cae8805fb652b4d1614997/e/804a1da43f242001a05129b4
+- https://cad.onshape.com/documents/c50ca6451b249995da2748a6/w/1c8d85dce02ac2f25df553af/e/6705fa9af859d8c94f1592fd
 
 Reference IDs:
-- document: `fb645318a27646d1d8840be6`
-- workspace: `d1cae8805fb652b4d1614997`
-- default element: `804a1da43f242001a05129b4`
+- document: `c50ca6451b249995da2748a6`
+- workspace: `1c8d85dce02ac2f25df553af`
+- default element: `6705fa9af859d8c94f1592fd`
 
 Current repo scope:
 - biped platform only
